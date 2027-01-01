@@ -1,0 +1,8 @@
+{
+	"$schema": "https://pi.dev/schemas/pi-roam-plugin.schema.json",
+	"name": "khosla.remix",
+	"version": "0.3.0",
+	"title": "RoamHub",
+	"description": "Find plugins for Pi Roam, see what each can touch before you install it, and have your agent make it your own. Trending, new and collections, all inside Pi.",
+	"requires": ["pi.control", "pi.sessions", "pi.harness", "pi.environments"]
+}
